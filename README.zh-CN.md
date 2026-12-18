@@ -15,10 +15,8 @@
 
 | 官网首页 | 规则构建器 |
 | :---: | :---: |
-| ![WebSite Locker 官网首页](assets/shot-hero.png) | ![WebSite Locker 规则构建器](assets/shot-builder.png) |
 
 <p align="center">
-  <img src="assets/shot-endcard.png" alt="蓝锁拦截画面" width="420">
 </p>
 
 ## 目录
@@ -42,7 +40,7 @@
 | :--- | :--- | :--- |
 | **自制力极差，需要系统级锁死（换浏览器/杀进程都解不开）** | **[Cold Turkey Blocker](https://getcoldturkey.com/)**（Win/Mac）· **[SelfControl](https://selfcontrolapp.com/)**（macOS） | 拦截运行在操作系统层，关浏览器、开无痕、甚至删软件都解不开锁。 |
 | **开源极客，想免费写复杂通配符 / 正则拦截规则** | **[LeechBlock NG](https://www.proginosko.com/leechblock/)** | 100% 免费开源（MPL-2.0），支持 30 组规则、路径级放行/拦截、定时与每日额度，Chrome/Firefox/Edge 全平台通用。 |
-| **不想注册账号、数据全留在本地、想要免费时间账本 + 防手贱严锁 + 不想按月订阅** | **[WebSite Locker（小蓝锁）](https://websitelocker.app/xiaolansuo?ref=github_awesome)** *(Chrome / Edge 等 Chromium 浏览器)* | 免登录直接用，浏览时长全存在浏览器本地且支持 CSV 导出；自带三档锁（黑铁提醒 / 白银 20 秒冷静抄写 / 黄金 7 天规则冻结不可改删）；Pro 为一次性买断。*(说明：本清单维护者开发)* |
+| **不想注册账号、数据全留在本地、想要免费时间账本 + 防手贱严锁 + 不想按月订阅** | **[WebSite Locker（小蓝锁）](https://websitelocker.app/xiaolansuo?ref=github_awesome)** *(Chrome / Edge 等 Chromium 浏览器)* | 免登录直接用，浏览时长全存在浏览器本地且支持 CSV 导出；自带三档锁（黑铁提醒 / 白银 20 秒冷静抄写 / 黄金 7 天规则冻结不可改删）；Pro 为一次性买断。*(说明：本清单维护者开发)* · [12 秒视频演示](https://youtube.com/shorts/6iJ3_NcWVxQ) |
 | **电脑 + 手机同时锁，愿意付订阅费省心同步** | **[Freedom](https://freedom.to/)** · **[Opal](https://www.opal.so/)** | 一键发起专注时段，电脑和手机上的社交/短视频 App 同步锁住。 |
 | **考研 / 考公 / 期末周备考（需要留网课视频，但要掐断短视频和刷手机）** | **[Forest](https://www.forestapp.cc/)**（管手机）+ **WebSite Locker / LeechBlock NG / Cold Turkey**（管电脑） | 手机端种树锁机，电脑端只拦首页推荐、短视频和摸鱼站，不影响看网课和查资料。 |
 | **不想装任何拦截插件，追求极致干净** | **`/etc/hosts`** · **[NextDNS](https://nextdns.io/)** · **[Pi-hole](https://pi-hole.net/)** · **[uBlock Origin](https://ublockorigin.com/)** | 在系统 Hosts、路由器/DNS 层拦截整个域名，或用 uBlock Origin 过滤规则精准隐藏首页推荐与短视频入口。 |

@@ -15,10 +15,8 @@ Most "best website blocker" articles on search engines are thin affiliate roundu
 
 | Home Page | Rule Builder |
 | :---: | :---: |
-| ![WebSite Locker home page](assets/shot-hero.png) | ![WebSite Locker rule builder](assets/shot-builder.png) |
 
 <p align="center">
-  <img src="assets/shot-endcard.png" alt="WebSite Locker blue-lock block screen" width="420">
 </p>
 
 ## Contents
@@ -79,7 +77,7 @@ Best when you need **URL-path precision** (for example, blocking `youtube.com/sh
 - **[LeechBlock NG](https://www.proginosko.com/leechblock/)** ([GitHub](https://github.com/proginosko/LeechBlockNG)) — The gold standard for open-source browser blocking. Supports up to 30 independent block sets, time windows, daily quotas, wildcard/regex URL matching, exception prefixes (`+example.com`), and access-control locks (password or random character string). Zero telemetry, zero upsells.
   - *Best for:* Technical users, Firefox/Edge/Chrome cross-browser users, and anyone who wants granular URL rules for free.
   - *Trade-off:* Utilitarian UI; no rich time-ledger dashboard or one-click category packs.
-- **[WebSite Locker](https://websitelocker.app/?ref=github_awesome)** ([Chrome Web Store](https://chromewebstore.google.com/detail/hngbkmjophpbjgfkpcjnelkmmlinbhmg?utm_source=github&utm_medium=readme&utm_campaign=awesome_blockers)) — *(Disclosure: maintained by the curator of this list)* — A Chrome/Chromium website blocker and local time ledger that works immediately without an account. Stores all browsing stats locally in `chrome.storage.local` with CSV export. Features three escalating lock modes: **Iron** (gentle 5-minute exemption logged to your ledger), **Silver** (20-second impulse cooldown + typing prompt), and **Gold** (Pro: 7-day rule freeze with no editing, pausing, or bypass), plus 1-click focus sessions (25/45/90 min) and category rules (Short Videos, Social Media, Adult/Harmful sites).
+- **[WebSite Locker](https://websitelocker.app/?ref=github_awesome)** ([Chrome Web Store](https://chromewebstore.google.com/detail/hngbkmjophpbjgfkpcjnelkmmlinbhmg?utm_source=github&utm_medium=readme&utm_campaign=awesome_blockers)) — *(Disclosure: maintained by the curator of this list)* — A Chrome/Chromium website blocker and local time ledger that works immediately without an account. Stores all browsing stats locally in `chrome.storage.local` with CSV export. Features three escalating lock modes: **Iron** (gentle 5-minute exemption logged to your ledger), **Silver** (20-second impulse cooldown + typing prompt), and **Gold** (Pro: 7-day rule freeze with no editing, pausing, or bypass), plus 1-click focus sessions (25/45/90 min) and category rules (Short Videos, Social Media, Adult/Harmful sites). · [12s video demo](https://youtube.com/shorts/6iJ3_NcWVxQ)
   - *Best for:* Chrome/Chromium users who want a visual local time ledger + progressive friction + strict 7-day rule freeze without creating an account or paying monthly subscriptions.
   - *Trade-off:* Chromium-only (no Firefox or mobile app); Gold lock and category rules require a one-time Pro unlock; like all browser extensions, it does not block other browsers.
 - **[StayFocusd](https://www.stayfocusd.com/)** — Long-running free Chrome extension built around a shared daily time budget ("Max Time Allowed") and a **Nuclear Option** that locks distracting sites (or everything except an allowlist) for a set number of hours.
