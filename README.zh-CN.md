@@ -13,8 +13,24 @@
 
 ---
 
+## 📸 截图预览
+
+| 官网首页 | 规则构建器 |
+| :---: | :---: |
+| ![WebSite Locker 官网首页](assets/shot-hero.png) | ![WebSite Locker 规则构建器](assets/shot-builder.png) |
+
+<p align="center">
+  <img src="assets/shot-endcard.png" alt="蓝锁拦截画面" width="420">
+</p>
+
+## 🎬 60 秒演示
+
+**[12 秒看完安装到拦截全过程](https://youtube.com/shorts/6iJ3_NcWVxQ)**（YouTube Shorts，从安装扩展到第一次拦截成功）。
+
 ## 目录
 
+- [📸 截图预览](#-截图预览)
+- [🎬 60 秒演示](#-60-秒演示)
 - [10 秒按场景选型](#10-秒按场景选型)
 - [12 款主流工具横向对比](#12-款主流工具横向对比)
 - [浏览器扩展类（精准按路径 / 额度拦截）](#浏览器扩展类精准按路径--额度拦截)

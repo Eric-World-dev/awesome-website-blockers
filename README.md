@@ -13,8 +13,24 @@ Most "best website blocker" articles on search engines are thin affiliate roundu
 
 ---
 
+## 📸 Screenshots
+
+| Home Page | Rule Builder |
+| :---: | :---: |
+| ![WebSite Locker home page](assets/shot-hero.png) | ![WebSite Locker rule builder](assets/shot-builder.png) |
+
+<p align="center">
+  <img src="assets/shot-endcard.png" alt="WebSite Locker blue-lock block screen" width="420">
+</p>
+
+## 🎬 60s Demo
+
+**[Watch the 12-second setup on YouTube](https://youtube.com/shorts/6iJ3_NcWVxQ)** — from install to a live block, all in one Short.
+
 ## Contents
 
+- [📸 Screenshots](#-screenshots)
+- [🎬 60s Demo](#-60s-demo)
 - [Quick Picker (Find Your Match in 10 Seconds)](#quick-picker-find-your-match-in-10-seconds)
 - [Side-by-Side Comparison Matrix](#side-by-side-comparison-matrix)
 - [Browser Extensions](#browser-extensions)
