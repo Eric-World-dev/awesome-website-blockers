@@ -23,10 +23,6 @@
   <img src="assets/shot-endcard.png" alt="蓝锁拦截画面" width="420">
 </p>
 
-## 🎬 60 秒演示
-
-**[12 秒看完安装到拦截全过程](https://youtube.com/shorts/6iJ3_NcWVxQ)**（YouTube Shorts，从安装扩展到第一次拦截成功）。
-
 ## 目录
 
 - [📸 截图预览](#-截图预览)

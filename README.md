@@ -23,10 +23,6 @@ Most "best website blocker" articles on search engines are thin affiliate roundu
   <img src="assets/shot-endcard.png" alt="WebSite Locker blue-lock block screen" width="420">
 </p>
 
-## 🎬 60s Demo
-
-**[Watch the 12-second setup on YouTube](https://youtube.com/shorts/6iJ3_NcWVxQ)** — from install to a live block, all in one Short.
-
 ## Contents
 
 - [📸 Screenshots](#-screenshots)
