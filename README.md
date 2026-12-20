@@ -161,6 +161,9 @@ Blockers stop impulsive visits; timers and time ledgers help you see where your 
 - **[ActivityWatch](https://activitywatch.net/)** — Free, open-source, cross-platform automated time tracker (Windows, macOS, Linux, Android) that stores 100% of your app and browser window history locally.
   - *Best for:* Full-system local time auditing without paying for cloud trackers like RescueTime.
   - *Trade-off:* Tracks time only; does not block websites.
+- **[Visual Timer](https://visualtimer.org/)** *(submitted by the author)* — Free, no-signup fullscreen browser countdown timer designed for classrooms, study sessions, and ADHD/focus timeboxing.
+  - *Best for:* Instant distraction-free visual countdowns on a study tab or projector without creating an account or installing software.
+  - *Trade-off:* Countdown timer only — does not block websites or log browsing history; supported by non-intrusive ads.
 
 ---
 
