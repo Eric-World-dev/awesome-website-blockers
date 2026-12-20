@@ -59,6 +59,7 @@ Pricing and tier details reflect publicly listed plans and may change over time.
 | **[Freedom](https://freedom.to/)** | Windows, macOS, iOS, Android, ChromeOS | Yes | No (cloud sync) | **High** (Locked Mode across devices) | Minimal | Trial (7 sessions) + **Subscription** (~$40/yr) or Lifetime |
 | **[StayFocusd](https://www.stayfocusd.com/)** | Chrome & Chromium | No | Yes | **Medium–High** (Nuclear Option, Require Challenge) | Basic (remaining daily allowance) | **Free** |
 | **[BlockSite](https://blocksite.co/)** | Chrome, Firefox, Edge, iOS, Android | Optional (for sync) | Partial (sync/analytics) | **Medium** (password protection, uninstall protection on Pro) | Basic Insights (Pro) | Freemium (limited free sites) + **Subscription** |
+| **[FocusBlock](https://alapha888.github.io/muse-plugins/focus-block.html)** *(submitted by the author)* | Microsoft Edge | No | Yes (local browser storage) | **Low–Medium** (domain/keyword rules redirect to a local block page; optional password lock, stored as a salted hash) | Basic (usage statistics, Pro) | Freemium (up to 20 rules free) + **One-time Pro** (¥19.9, no subscription) |
 | **[SelfControl](https://selfcontrolapp.com/)** | macOS | No | Yes | **Very High** (host/firewall lock survives reboot & app deletion) | No | **100% Free & Open Source** (GPL) |
 | **[FocusMe](https://focusme.com/)** | Windows, macOS, Linux, Android, iOS | Yes | Hybrid (cloud license/sync) | **Very High** (Forced Mode, password/random-key/time locks) | Yes (activity tracking) | 14-day Trial + **Subscription** (~$119/yr) or Lifetime |
 | **[Opal](https://www.opal.so/)** | iOS, macOS, Chrome extension | Yes | No (cloud account) | **High** (Deep Focus / Hard Mode on iOS Screen Time) | Yes (Focus Score & screen-time breakdown) | Limited Free + **Subscription** (~$100/yr) |
@@ -89,6 +90,9 @@ Best when you need **URL-path precision** (for example, blocking `youtube.com/sh
 - **[Unhook](https://unhook.app/)** — Dedicated YouTube de-clutter extension (Chrome, Firefox, Edge) that hides Shorts, Home Feed, Recommended Sidebar, Comments, and End-Screen cards without blocking the video player itself.
   - *Best for:* Students and developers who rely on YouTube tutorials but lose hours to recommendations and Shorts.
   - *Trade-off:* YouTube-only (not a general site blocker).
+- **[FocusBlock](https://alapha888.github.io/muse-plugins/focus-block.html)** *(submitted by the author)* — Microsoft Edge extension that blocks distracting websites by domain or keyword rule (keyword rules also catch subdomains), redirecting matches to a local block page. No account, no analytics, no network requests; free tier allows up to 20 rules blocking around the clock, and an optional one-time Pro adds unlimited rules, time-window schedules (including overnight windows), a password lock (stored only as a salted hash), a focus timer and usage statistics.
+  - *Best for:* Edge users who want scheduled website blocking with everything kept in local browser storage and no subscription.
+  - *Trade-off:* Edge-only (no Chrome Web Store or Firefox listing yet); closed source; settings do not sync across devices; like all browser extensions, it does not block other browsers. Early-stage indie tool with small install numbers and no independent reviews yet.
 
 ---
 
