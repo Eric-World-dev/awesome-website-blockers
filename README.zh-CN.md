@@ -59,6 +59,7 @@
 | **[Freedom](https://freedom.to/)** | Win, Mac, iOS, Android, ChromeOS | 是 | 否（云端同步） | **高**（多端 Locked Mode） | 较弱 | 试用 7 次后需**订阅**（约 $40/年）或终身版 |
 | **[StayFocusd](https://www.stayfocusd.com/)** | Chrome / Chromium | 否 | 是 | **中高**（核弹模式、长文本挑战） | 基础（今日剩余额度） | **免费** |
 | **[BlockSite](https://blocksite.co/)** | Chrome, Firefox, Edge, iOS, Android | 可选（同步需登录） | 部分 | **中**（密码锁、防卸载需 Pro） | 基础统计（Pro） | 免费版限站点数 + **订阅制** |
+| **[FocusBlock](https://alapha888.github.io/muse-plugins/focus-block.html)** *（作者自荐）* | Microsoft Edge | 否 | 是（浏览器本地存储） | **低–中**（域名/关键词规则跳转本地拦截页；可选密码锁，仅存加盐哈希） | 基础（使用统计，Pro） | 免费版（最多 20 条规则）+ **一次性 Pro**（¥19.9，非订阅） |
 | **[SelfControl](https://selfcontrolapp.com/)** | macOS | 否 | 是 | **极高**（系统层锁死，重启/删 App 均无效） | 无 | **完全免费开源**（GPL） |
 | **[FocusMe](https://focusme.com/)** | Win, Mac, Linux, Android, iOS | 是 | 混合（云端授权） | **极高**（Forced Mode、启动次数限制） | 有（活动追踪） | 14 天试用 + **订阅制**（约 $119/年）或高价终身版 |
 | **[Opal](https://www.opal.so/)** | iOS, macOS, Chrome 扩展 | 是 | 否（云端账号） | **高**（iOS 屏幕使用时间硬锁） | 有（专注评分与时长分布） | 免费版限制较多 + **订阅制**（约 $100/年） |
@@ -93,6 +94,9 @@
 - **[Unhook](https://unhook.app/)** — 专门给 YouTube 动手术的免费扩展，可单独隐藏首页信息流、右侧推荐、Shorts 短视频和评论区，只留搜索框和正在看的视频。
   - *适合谁：* 每天靠 YouTube 学编程/语言/考研，但一打开首页就被吸走半小时的人。
 
+- **[FocusBlock](https://alapha888.github.io/muse-plugins/focus-block.html)** *（作者自荐）* — Microsoft Edge 扩展，按域名或关键词规则拦截分心网站（关键词规则同时覆盖子域名），命中后跳转本地拦截页。无账号、无分析、无网络请求；免费版最多 20 条规则全天拦截，可选一次性 Pro 增加无限规则、时间窗口排程（含跨夜窗口）、密码锁（仅存加盐哈希）、专注计时与使用统计。
+  - *适合：* 想要排程拦截、数据全留浏览器本地、且不付订阅费的 Edge 用户。
+  - *局限：* 仅 Edge（暂无 Chrome 应用商店或 Firefox 上架）；闭源；设置不跨设备同步；与所有浏览器扩展一样，拦不住其他浏览器。早期独立工具，安装量小，尚无独立评测。
 ---
 
 ## 桌面系统级硬锁（防切换浏览器绕过）
