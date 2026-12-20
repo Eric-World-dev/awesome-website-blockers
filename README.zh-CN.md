@@ -129,6 +129,7 @@
 
 - **[Forest（专注森林）](https://www.forestapp.cc/)** — 种树番茄钟，离开 App 树就会枯死，非常适合备考族用来管住手机、记录每日专注时长。
 - **[ActivityWatch](https://activitywatch.net/)** — 完全免费开源、纯本地运行的跨平台自动时间追踪软件（Win/Mac/Linux/Android），能精确统计你在每个桌面软件和网页上花了多少时间，不联网也不收费（只统计不拦截）。
+- **[Visual Timer](https://visualtimer.org/)** *（作者自荐）* — 免费、免登录的浏览器全屏可视化倒计时器，适合课堂教学、备考自习与专注时段计时（纯计时不拦截网页，由非侵入式广告维持免费）。
 
 ---
 
