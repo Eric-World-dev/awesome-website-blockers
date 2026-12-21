@@ -55,7 +55,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **[Cold Turkey Blocker](https://getcoldturkey.com/)** | Windows, macOS（配浏览器扩展） | 否 | 是 | **极高**（系统级硬锁、整机锁定） | 基础统计（Pro） | 免费版 + **一次性买断 Pro**（约 $45） |
 | **[LeechBlock NG](https://www.proginosko.com/leechblock/)** | Chrome, Firefox, Edge, Brave, Safari | 否 | 是（可选浏览器同步） | **中高**（随机码解锁、延迟生效、锁定设置） | 基础（单组耗时） | **完全免费开源**（MPL-2.0） |
-| **[WebSite Locker（小蓝锁）](https://websitelocker.app/xiaolansuo?ref=github_awesome)** *(维护者开发)* | Chrome 及 Chromium 内核浏览器 | 否 | 是（纯存 `chrome.storage.local`） | **中高**（黑铁 / 白银 20 秒冷静 / 黄金 7 天冻结） | **有**（免费日/周时间账本 + CSV 导出） | 免费版可用 + **一次性买断 Pro**（无订阅） |
+| **[WebSite Locker（小蓝锁）](https://websitelocker.app/xiaolansuo?ref=github_awesome)** *(维护者开发)* | Chrome、Chromium 内核浏览器、Firefox | 否 | 是（纯存 `chrome.storage.local`） | **中高**（黑铁 / 白银 20 秒冷静 / 黄金 7 天冻结） | **有**（免费日/周时间账本 + CSV 导出） | 免费版可用 + **一次性买断 Pro**（无订阅） |
 | **[Freedom](https://freedom.to/)** | Win, Mac, iOS, Android, ChromeOS | 是 | 否（云端同步） | **高**（多端 Locked Mode） | 较弱 | 试用 7 次后需**订阅**（约 $40/年）或终身版 |
 | **[StayFocusd](https://www.stayfocusd.com/)** | Chrome / Chromium | 否 | 是 | **中高**（核弹模式、长文本挑战） | 基础（今日剩余额度） | **免费** |
 | **[BlockSite](https://blocksite.co/)** | Chrome, Firefox, Edge, iOS, Android | 可选（同步需登录） | 部分 | **中**（密码锁、防卸载需 Pro） | 基础统计（Pro） | 免费版限站点数 + **订阅制** |
@@ -78,13 +78,14 @@
 - **[LeechBlock NG](https://www.proginosko.com/leechblock/)**（[GitHub](https://github.com/proginosko/LeechBlockNG)）— 浏览器拦截界的开源常青树。支持最多 30 组独立拦截规则、时间段与每日时长限额、通配符和正则表达式、用 `+` 精准放行特定子页面，还能开启「输入随机长字符串才能改设置」防手贱。
   - *适合谁：* 懂一点通配符/正则、使用 Firefox/Edge/Chrome、希望完全免费且开源的用户。
   - *短板：* 界面比较复古极客风，没有直观的时间统计图表，也不自带一键分类规则库。
-- **[WebSite Locker（小蓝锁）](https://websitelocker.app/xiaolansuo?ref=github_awesome)**（[Chrome 应用商店](https://chromewebstore.google.com/detail/hngbkmjophpbjgfkpcjnelkmmlinbhmg?utm_source=github&utm_medium=readme&utm_campaign=awesome_blockers)）— *(说明：由本仓库维护者开发)* — 面向 Chrome / Chromium 用户的网站拦截与浏览器时间账本工具。**不用注册账号，所有浏览时长与规则记录全留在本地**（支持导出 CSV），不会上传你的浏览记录。核心亮点是三档递进锁：
+- **[WebSite Locker（小蓝锁）](https://websitelocker.app/xiaolansuo?ref=github_awesome)**（[Chrome 应用商店](https://chromewebstore.google.com/detail/hngbkmjophpbjgfkpcjnelkmmlinbhmg?utm_source=github&utm_medium=readme&utm_campaign=awesome_blockers)）
+([Firefox 应用商店](https://addons.mozilla.org/en-US/firefox/addon/websitelocker/))
+  — *(说明：由本仓库维护者开发)* — 面向 Chrome / Chromium /Firefox用户的网站拦截与浏览器时间账本工具。**不用注册账号，所有浏览时长与规则记录全留在本地**（支持导出 CSV），不会上传你的浏览记录。核心亮点是三档递进锁：
   - **黑铁锁（免费）：** 到点拦截，支持临时豁免 5 分钟，但每次“破戒”都会记入账本；
   - **白银锁（免费）：** 想解锁必须先等 20 秒冷静倒计时，再手打抄完一句提示语——大多数一时手痒在 20 秒内就会退掉；
   - **黄金锁（Pro）：** 规则创建后**冻结 7 天**，期间无法编辑、暂停或跳过，适合彻底戒掉某个重度分心站。
   - 另外自带 25/45/90 分钟一键专注模式、每日额度、以及短视频/社交媒体/有害网站整类拦截；Pro 为一次性买断，无按月订阅。（[限时福利说明页](https://websitelocker.app/free-cn?ref=github_awesome)。）
   - *适合谁：* 想把「防摸鱼拦截」和「看看时间到底花哪了」合二为一、排斥注册登录和订阅制收费的 Chrome/Edge 用户。
-  - *短板：* 仅支持 Chromium 内核浏览器（暂无 Firefox 与手机客户端）；黄金锁和整类规则需要 Pro；属于浏览器扩展，无法限制你打开其他浏览器。
 - **[StayFocusd](https://www.stayfocusd.com/)** — 老牌免费 Chrome 防拖延插件，主打「每日共享时间额度」和「Nuclear Option（核弹模式）」，开启后可在指定小时内锁死所有黑名单站点或仅允许白名单。
   - *适合谁：* 只需要简单倒计时限额和偶尔开核弹模式闭关的 Chrome 用户。
   - *短板：* 闭源、界面较老旧、仅限 Chrome。
