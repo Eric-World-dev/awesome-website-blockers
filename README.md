@@ -65,6 +65,7 @@ Pricing and tier details reflect publicly listed plans and may change over time.
 | **[Opal](https://www.opal.so/)** | iOS, macOS, Chrome extension | Yes | No (cloud account) | **High** (Deep Focus / Hard Mode on iOS Screen Time) | Yes (Focus Score & screen-time breakdown) | Limited Free + **Subscription** (~$100/yr) |
 | **[Forest](https://www.forestapp.cc/)** | iOS, Android, Chrome/Firefox extension | Optional (for sync) | Hybrid | **Low–Medium** (behavioral accountability; allowlist mode) | Yes (focus session history & tags) | Paid upfront on iOS (~$4) / Free w/ ads on Android + optional Plus subscription |
 | **[One Sec](https://one-sec.app/)** | iOS, Android, macOS, Chrome/Safari/Firefox | No | Yes | **Low–Medium** (intentional friction: breathing pause & delay) | Yes (intervention & saved-time stats) | Free (1 app) + **Subscription** (~$20/yr) or Lifetime |
+| **[NoMo](https://nomoinc.co/)** *(submitted by the author)* | iOS (iPhone only) | No (starts without an email address) | Hybrid (journal stays on device; progress syncs to an anonymous account) | **Low–Medium** (Screen Time block during a session; a session can be ended early) | Focus sessions only (full insights in Premium) | Free app blocking + optional **Subscription** ($34.99/yr) or Lifetime |
 | **[NextDNS](https://nextdns.io/)** | Network / Router / OS (Win, Mac, Linux, iOS, Android) | Yes (config profile) | No (configurable log retention / disable logs) | **High** (network-level across all browsers & apps) | DNS query analytics (optional) | Freemium (**300k queries/mo free**) + $19.90/yr Pro |
 
 > **Reality check on browser-only blockers:** Any browser extension can theoretically be bypassed by opening a second browser (e.g., Safari or Firefox when you only installed the extension on Chrome) or creating a fresh browser profile. If you need tamper-proof enforcement against your own late-night workarounds, pair a browser tool with an OS-level blocker like **Cold Turkey** / **SelfControl** or DNS filtering via **NextDNS**.
@@ -127,6 +128,9 @@ Best when blocking your laptop just pushes the habit straight onto your phone.
 - **[ScreenZen](https://www.screenzen.co/)** — Generous, lightweight app blocker for iOS, Android, and macOS focused on configurable pauses, daily open limits (e.g., "max 5 opens/day, 7 minutes each"), and streak tracking.
   - *Best for:* People who want One Sec-style pauses + strict open counts on mobile without paying high subscription fees.
   - *Trade-off:* Smaller desktop/browser feature set than dedicated desktop blockers.
+- **[NoMo](https://nomoinc.co/)** *(submitted by the author)* — iPhone study timer that blocks the apps you choose while a session runs, plus one weekly schedule, both free. Sessions earn coins for a small island village where pets move in.
+  - *Best for:* Students who want a Forest-style reward and an actual app block in the same timer.
+  - *Trade-off:* iPhone only, no built-in Pomodoro breaks, and you can end a session early; website blocking and extra schedules need Premium.
 
 ---
 
