@@ -29,6 +29,7 @@ Most "best website blocker" articles on search engines are thin affiliate roundu
 - [DNS, Network & Zero-Extension DIY Methods](#dns-network--zero-extension-diy-methods)
 - [Focus Timers, Time Trackers & Habit Companions](#focus-timers-time-trackers--habit-companions)
 - [Practical Setup Guides](#practical-setup-guides)
+- [WebSite Locker Alternatives & Head-to-Head Comparisons](#websitelocker-alternatives--head-to-head-comparisons)
 - [How Tools Are Evaluated](#how-tools-are-evaluated)
 - [Contributing](#contributing)
 
@@ -187,6 +188,20 @@ Step-by-step, copy-paste configurations for the most common real-world distracti
    Why blockers require sensitive browser permissions, what to check before installing, and the best local-only alternatives that don't force accounts or subscriptions.
 4. **[Zero-Extension Blocking: `/etc/hosts` & DNS-Level Filtering](guides/hosts-file-and-dns-blocking.md)**
    Exact `/etc/hosts` commands for macOS, Windows, and Linux (including DNS cache flushing and browser DoH caveats), plus NextDNS setup.
+
+---
+
+## WebSite Locker Alternatives & Head-to-Head Comparisons
+
+If you are specifically shopping for a replacement for one of the mainstream blockers above, these focused comparison pages put **WebSite Locker** side by side with the tools people usually switch from — what carries over, what does not, and where each tool still wins:
+
+- **[WebSite Locker alternatives — the full comparison shortlist](https://websitelocker.app/alternatives)** — every mainstream blocker mapped to the situation it fits best, in one place.
+- **[Cold Turkey alternative](https://websitelocker.app/cold-turkey-alternative)** — a one-time-license desktop blocker compared feature by feature, including the platform gaps (Linux, Android) that change the math.
+- **[Freedom alternative](https://websitelocker.app/freedom-alternative)** — cross-device session blocking without a recurring subscription or a cloud account.
+- **[Opal alternative](https://websitelocker.app/opal-alternative)** — iPhone-style screen-time control extended to desktop, Android, and the router.
+- **[Website blocker without a subscription](https://websitelocker.app/subscription-blocker-alternative)** — what a one-time license actually changes compared to per-month pricing.
+
+*(Disclosure: the comparison pages above are maintained by the curator of this list, like WebSite Locker itself. Each page also links out to the competing tools it discusses and states where those tools are the stronger choice.)*
 
 ---
 
