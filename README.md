@@ -29,7 +29,7 @@ Most "best website blocker" articles on search engines are thin affiliate roundu
 - [DNS, Network & Zero-Extension DIY Methods](#dns-network--zero-extension-diy-methods)
 - [Focus Timers, Time Trackers & Habit Companions](#focus-timers-time-trackers--habit-companions)
 - [Practical Setup Guides](#practical-setup-guides)
-- [WebSite Locker Alternatives & Head-to-Head Comparisons](#websitelocker-alternatives--head-to-head-comparisons)
+- [WebSite Locker Alternatives & Head-to-Head Comparisons](#website-locker-alternatives--head-to-head-comparisons)
 - [How Tools Are Evaluated](#how-tools-are-evaluated)
 - [Contributing](#contributing)
 
